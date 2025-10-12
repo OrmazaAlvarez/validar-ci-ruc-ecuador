@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    
+    <!-- Información del paquete NuGet -->
+    <PackageId>EcuadorIdentificationValidator</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>OrmazaAlvarez</Authors>
+    <Company>OrmazaAlvarez</Company>
+    <Description>Librería para validar Cédulas de Identidad y RUC de Ecuador. Valida el formato, dígitos verificadores y códigos de provincia según las normativas ecuatorianas.</Description>
+    <PackageTags>ecuador;cedula;ruc;validator;identificacion</PackageTags>
+    <RepositoryUrl>https://github.com/OrmazaAlvarez/validar-ci-ruc-ecuador</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/OrmazaAlvarez/validar-ci-ruc-ecuador</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+</Project>
