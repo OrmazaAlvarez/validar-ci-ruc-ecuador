@@ -1,8 +1,4 @@
-﻿using System.Collections.Generic;
-using System.Runtime.Serialization;
-using System.Collections;
-using System.Text;
-using System;
+﻿using System;
 
 namespace validar_ci_ruc_ecuador
 {

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33103.184
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "validar-ci-ruc-ecuador", "validar-ci-ruc-ecuador.csproj", "{6DD2A4A8-1B30-4559-BFEF-CCBE648437FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6DD2A4A8-1B30-4559-BFEF-CCBE648437FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6DD2A4A8-1B30-4559-BFEF-CCBE648437FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6DD2A4A8-1B30-4559-BFEF-CCBE648437FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6DD2A4A8-1B30-4559-BFEF-CCBE648437FB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {73DE7EDE-5A6E-4A79-A895-C15DA8EFC621}
+	EndGlobalSection
+EndGlobal
